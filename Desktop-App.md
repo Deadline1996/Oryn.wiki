@@ -1,5 +1,3 @@
-# Desktop App
-
 ## Login & Endpoint
 - Set the backend endpoint in Settings.
 - Sign in with your Oryn credentials.
